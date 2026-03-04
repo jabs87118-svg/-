@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>رسالة اعتذار لغلي حد فحياتي كلها 😁🌍</title>
+  <style>
+    body {
+      background: #f0f0f0;
+      font-family: Arial, sans-serif;
+      text-align: center;
+      padding: 50px;
+    }
+    .container {
+      background: white;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      display: inline-block;
+    }
+    h1 {
+      color: #333;
+    }
+    p {
+      color: #555;
+      font-size: 18px;
+      margin-top: 20px;
+    }
+    .signature {
+      margin-top: 40px;
+      font-style: italic;
+      color: #777;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h1>رسالة اعتذار لطفلتي واتمني ترضي 🥺💗</h1>
+    <p>حبيبتي الغالية،</p>
+    <p>أنا عارف اني زعلتك وزعلتك اوي بس والله مقصدش حقك عليه بجد واتمني ترضي ومتكونيش زعللنه من ابنك حبيبك 🥺 وانا غلط فحقك وزعلتك اوي وبجد حقك عليه يا اغلي واحن واطيب وارق واجمل واحلي حد فحياتي كلها وانا بحبك اوي اوي بطد ومقدرش ازعلك وانا قاصد او اني اخليكي تعيكي وانتي اغلي حد فحايتي والله وانا عارف انك زعلانه قد القلب ونبضاتو وقد البحر وسمكاتو وقد القمر ونجماتو و بس انتي قلبي ونبضاتو وقمري ونجماتو وبحري  وسمكاتو يا لؤلؤ بحري  بحبك ابت وحقك عليه بجد 🥹💗😁😁♥️ I love you.</p>
+    <p class="signature">من عبودي الي طفلتي </p>
+  </div>
+
+</body>
+</html>
